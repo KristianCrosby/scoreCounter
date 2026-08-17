@@ -1,0 +1,30 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+                <div class=column-one>
+                    <h3>HOME</h3>
+                        <div id=display-board-home>0</div>
+                  <div class="buttons">  
+                    <button class="addedButtons" onclick="homeAddOne()">+1</button>
+                    <button class="addedButtons" onclick="homeAddTwo()">+2</button>
+                    <button class="addedButtons" onclick="homeAddThree()">+3</button>
+                  </div>
+                </div>
+                
+                <div class=column-two>
+                    <h3>GUEST</h3>
+                        <div id=display-board-guest>0</div>
+                     <div class="buttons">   
+                        <button class="addedButtons" onclick="guestAddOne()">+1</button>
+                        <button class="addedButtons" onclick="guestAddTwo()">+2</button>
+                        <button class="addedButtons" onclick="guestAddThree()">+3</button>
+                     </div>
+                </div>
+        </div>
+        <div class=reset-container><button class="reset-btn" onclick="reset()">reset</button></div>
+        <script src="scorejs.js"></script>
+    </body>
+</html>
